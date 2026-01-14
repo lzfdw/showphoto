@@ -17,39 +17,54 @@
     </header>
 
     <section class="gallery">
-      <article class="photo wide">
-        <img alt="IMG 6841" src="img/IMG_6841.JPG" />
-        <div class="caption">IMG 6841</div>
+      <article class="photo wide" data-date="2025-05-17" data-location="" data-event="">
+        <img alt="IMG_6841" src="img/IMG_6841.JPG" />
+        <div class="caption">IMG_6841</div>
       </article>
-      <article class="photo tall">
-        <img alt="IMG 8387" src="img/IMG_8387.JPG" />
-        <div class="caption">IMG 8387</div>
+      <article class="photo tall" data-date="2025-10-06" data-location="" data-event="">
+        <img alt="IMG_8246" src="img/IMG_8246.DNG" />
+        <div class="caption">IMG_8246</div>
       </article>
-      <article class="photo medium">
-        <img alt="IMG 8403" src="img/IMG_8403.JPG" />
-        <div class="caption">IMG 8403</div>
+      <article class="photo medium" data-date="2025-10-15" data-location="" data-event="">
+        <img alt="IMG_8283" src="img/IMG_8283.DNG" />
+        <div class="caption">IMG_8283</div>
       </article>
-      <article class="photo medium">
-        <img alt="IMG 8470" src="img/IMG_8470.JPG" />
-        <div class="caption">IMG 8470</div>
+      <article class="photo medium" data-date="2025-10-30" data-location="" data-event="">
+        <img alt="IMG_8357" src="img/IMG_8357.DNG" />
+        <div class="caption">IMG_8357</div>
       </article>
-      <article class="photo small">
-        <img alt="IMG 8611" src="img/IMG_8611.JPG" />
-        <div class="caption">IMG 8611</div>
+      <article class="photo small" data-date="2025-11-06" data-location="" data-event="">
+        <img alt="IMG_8387" src="img/IMG_8387.JPG" />
+        <div class="caption">IMG_8387</div>
       </article>
-      <article class="photo small">
-        <img alt="IMG 8622" src="img/IMG_8622.JPG" />
-        <div class="caption">IMG 8622</div>
+      <article class="photo small" data-date="2025-11-10" data-location="" data-event="">
+        <img alt="IMG_8403" src="img/IMG_8403.JPG" />
+        <div class="caption">IMG_8403</div>
       </article>
-      <article class="photo medium">
-        <img alt="IMG 8673" src="img/IMG_8673.JPG" />
-        <div class="caption">IMG 8673</div>
+      <article class="photo wide" data-date="2025-11-20" data-location="" data-event="">
+        <img alt="IMG_8470" src="img/IMG_8470.JPG" />
+        <div class="caption">IMG_8470</div>
       </article>
-      <article class="photo medium">
-        <img alt="IMG 8684" src="img/IMG_8684.JPG" />
-        <div class="caption">IMG 8684</div>
+      <article class="photo tall" data-date="2025-12-11" data-location="" data-event="">
+        <img alt="IMG_8611" src="img/IMG_8611.JPG" />
+        <div class="caption">IMG_8611</div>
+      </article>
+      <article class="photo medium" data-date="2025-12-11" data-location="" data-event="">
+        <img alt="IMG_8622" src="img/IMG_8622.JPG" />
+        <div class="caption">IMG_8622</div>
+      </article>
+      <article class="photo medium" data-date="2025-12-11" data-location="" data-event="">
+        <img alt="IMG_8673" src="img/IMG_8673.JPG" />
+        <div class="caption">IMG_8673</div>
+      </article>
+      <article class="photo small" data-date="2025-12-11" data-location="" data-event="">
+        <img alt="IMG_8684" src="img/IMG_8684.JPG" />
+        <div class="caption">IMG_8684</div>
       </article>
     </section>
+    <div class="note">
+      提示：相册按 data-date 时间排序并按月份分组，点击可查看地点与事件信息。
+    </div>
   </main>
 
   <div class="lightbox" aria-hidden="true">
@@ -57,6 +72,11 @@
     <div class="lightbox__content">
       <img class="lightbox__image" alt="放大图片" />
       <div class="lightbox__caption"></div>
+      <div class="lightbox__meta">
+        <div class="lightbox__meta-row"><span class="lightbox__label">日期</span><span class="lightbox__value" data-role="date"></span></div>
+        <div class="lightbox__meta-row"><span class="lightbox__label">地点</span><span class="lightbox__value" data-role="location"></span></div>
+        <div class="lightbox__meta-row"><span class="lightbox__label">事件</span><span class="lightbox__value" data-role="event"></span></div>
+      </div>
     </div>
   </div>
 

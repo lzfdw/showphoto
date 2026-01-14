@@ -74,9 +74,27 @@ header {
 
 .gallery {
   display: grid;
+  gap: 28px;
+  animation: rise 0.9s ease both;
+}
+
+.month-group {
+  display: grid;
+  gap: 16px;
+}
+
+.month-title {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.month-grid {
+  display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 18px;
-  animation: rise 0.9s ease both;
 }
 
 .photo {
@@ -191,15 +209,17 @@ header {
 
 .lightbox__content {
   width: min(90vw, 980px);
-  max-height: 82vh;
+  max-height: 86vh;
   display: grid;
   gap: 12px;
   justify-items: center;
+  overflow: auto;
+  padding: 6px;
 }
 
 .lightbox__image {
   width: 100%;
-  max-height: 82vh;
+  max-height: 70vh;
   object-fit: contain;
   border-radius: 18px;
   box-shadow: 0 30px 70px rgba(14, 12, 9, 0.35);
@@ -210,6 +230,36 @@ header {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   font-size: 13px;
+}
+
+.lightbox__meta {
+  width: min(90vw, 720px);
+  display: grid;
+  gap: 6px;
+  padding: 10px 16px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fef7ef;
+  font-size: 14px;
+}
+
+.lightbox__meta-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.lightbox__label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.lightbox__value {
+  text-align: right;
+  flex: 1;
 }
 
 .lightbox__close {
@@ -255,7 +305,15 @@ header {
   }
 
   .gallery {
+    gap: 20px;
+  }
+
+  .month-grid {
     gap: 14px;
+  }
+
+  .lightbox__image {
+    max-height: 55vh;
   }
 }
 
